@@ -1,44 +1,44 @@
 {
   "MU": {
-    "missing_count": 1,
+    "missing_count": 0,
     "rolling_high": 707.7000122070312,
-    "last_price": 638.27001953125,
+    "last_price": 699.2000122070312,
     "effective_stop": 700,
-    "last_checked": "2026-11-27T16:17:14.462072",
+    "last_checked": "2026-11-30T18:35:24.349407",
     "alert_status": "breached",
-    "breach_last_notified": "2026-11-27"
+    "breach_last_notified": "2026-11-30"
   },
   "SKHY": {
-    "missing_count": 1,
-    "rolling_high": 124.27999877929688,
-    "last_price": 116.56999969482422,
-    "effective_stop": 108.12359893798828,
-    "last_checked": "2026-11-27T16:17:16.097522",
+    "missing_count": 0,
+    "rolling_high": 129.11500549316406,
+    "last_price": 129.11500549316406,
+    "effective_stop": 112.33005477905273,
+    "last_checked": "2026-11-30T18:35:25.987957",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "HY9H": {
-    "missing_count": 1,
-    "rolling_high": 802.0,
-    "last_price": 756.0,
-    "effective_stop": 700,
-    "last_checked": "2026-11-27T16:17:17.760109",
+    "missing_count": 0,
+    "rolling_high": 858.0,
+    "last_price": 858.0,
+    "effective_stop": 746.46,
+    "last_checked": "2026-11-30T18:35:27.646028",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "TSM": {
-    "missing_count": 1,
-    "rolling_high": 363.6000061035156,
-    "last_price": 349.3500061035156,
+    "missing_count": 0,
+    "rolling_high": 365.2250061035156,
+    "last_price": 365.2250061035156,
     "effective_stop": 365,
-    "last_checked": "2026-11-27T16:17:19.413123",
-    "alert_status": "breached",
+    "last_checked": "2026-11-30T18:35:29.333212",
+    "alert_status": "watch",
     "breach_last_notified": "2026-11-27"
   },
   "correlation": {
     "sox_below_50dma": {
       "active": true,
-      "last_notified": "2026-11-27"
+      "last_notified": "2026-11-30"
     },
     "dram_etf_drop": {
       "active": false,
@@ -49,8 +49,8 @@
       "last_notified": "2026-11-23"
     },
     "fx_krw_eur": {
-      "active": false,
-      "last_notified": "2026-09-22"
+      "active": true,
+      "last_notified": "2026-11-30"
     }
   }
 }

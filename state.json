@@ -1,6 +1,6 @@
 {
   "MU": {
-    "missing_count": 2,
+    "missing_count": 3,
     "rolling_high": 739.0800170898438,
     "last_price": 709.77001953125,
     "effective_stop": 700,
@@ -9,7 +9,7 @@
     "breach_last_notified": "2026-11-30"
   },
   "SKHY": {
-    "missing_count": 2,
+    "missing_count": 3,
     "rolling_high": 133.7899932861328,
     "last_price": 124.62000274658203,
     "effective_stop": 116.39729415893555,
@@ -18,7 +18,7 @@
     "breach_last_notified": "2026-11-17"
   },
   "HY9H": {
-    "missing_count": 2,
+    "missing_count": 3,
     "rolling_high": 896.0,
     "last_price": 850.0,
     "effective_stop": 779.52,
@@ -27,7 +27,7 @@
     "breach_last_notified": "2026-11-17"
   },
   "TSM": {
-    "missing_count": 2,
+    "missing_count": 3,
     "rolling_high": 358.4100036621094,
     "last_price": 324.260009765625,
     "effective_stop": 365,

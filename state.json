@@ -1,47 +1,47 @@
 {
   "MU": {
-    "missing_count": 8,
-    "rolling_high": 739.0800170898438,
-    "last_price": 709.77001953125,
+    "missing_count": 0,
+    "rolling_high": 801.7899780273438,
+    "last_price": 801.7899780273438,
     "effective_stop": 700,
-    "last_checked": "2026-12-10T22:04:17.609111",
-    "alert_status": "watch",
+    "last_checked": "2026-12-16T21:51:47.124970",
+    "alert_status": "ok",
     "breach_last_notified": "2026-11-30"
   },
   "SKHY": {
-    "missing_count": 8,
-    "rolling_high": 133.7899932861328,
-    "last_price": 124.62000274658203,
-    "effective_stop": 116.39729415893555,
-    "last_checked": "2026-12-10T22:04:19.197654",
+    "missing_count": 0,
+    "rolling_high": 128.85000610351562,
+    "last_price": 128.35000610351562,
+    "effective_stop": 112.09950531005859,
+    "last_checked": "2026-12-16T21:51:48.818609",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "HY9H": {
-    "missing_count": 8,
-    "rolling_high": 896.0,
+    "missing_count": 0,
+    "rolling_high": 852.0,
     "last_price": 850.0,
-    "effective_stop": 779.52,
-    "last_checked": "2026-12-10T22:04:20.802290",
+    "effective_stop": 741.24,
+    "last_checked": "2026-12-16T21:51:50.617391",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "TSM": {
-    "missing_count": 8,
-    "rolling_high": 358.4100036621094,
-    "last_price": 324.260009765625,
+    "missing_count": 0,
+    "rolling_high": 333.3999938964844,
+    "last_price": 333.3999938964844,
     "effective_stop": 365,
-    "last_checked": "2026-12-10T22:04:22.412840",
+    "last_checked": "2026-12-16T21:51:52.316691",
     "alert_status": "breached",
-    "breach_last_notified": "2026-12-10"
+    "breach_last_notified": "2026-12-16"
   },
   "correlation": {
     "sox_below_50dma": {
       "active": true,
-      "last_notified": "2026-12-10"
+      "last_notified": "2026-12-16"
     },
     "dram_etf_drop": {
-      "active": true,
+      "active": false,
       "last_notified": "2026-12-10"
     },
     "kospi_drop": {

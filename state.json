@@ -1,38 +1,38 @@
 {
   "MU": {
-    "missing_count": 2,
+    "missing_count": 0,
     "rolling_high": 859.8099975585938,
-    "last_price": 800.0,
+    "last_price": NaN,
     "effective_stop": 730.8384979248046,
-    "last_checked": "2026-12-21T21:46:17.525585",
+    "last_checked": "2026-12-23T13:14:40.957259",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-30"
   },
   "SKHY": {
-    "missing_count": 2,
+    "missing_count": 0,
     "rolling_high": 136.82000732421875,
-    "last_price": 131.3699951171875,
+    "last_price": NaN,
     "effective_stop": 119.03340637207032,
-    "last_checked": "2026-12-21T21:46:19.170785",
+    "last_checked": "2026-12-23T13:14:42.538811",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "HY9H": {
-    "missing_count": 2,
+    "missing_count": 0,
     "rolling_high": 894.0,
-    "last_price": 862.0,
+    "last_price": 822.0,
     "effective_stop": 777.78,
-    "last_checked": "2026-12-21T21:46:20.813028",
+    "last_checked": "2026-12-23T13:14:44.135459",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "TSM": {
-    "missing_count": 2,
+    "missing_count": 0,
     "rolling_high": 358.0400085449219,
-    "last_price": 358.0400085449219,
+    "last_price": NaN,
     "effective_stop": 365,
-    "last_checked": "2026-12-21T21:46:22.496361",
-    "alert_status": "breached",
+    "last_checked": "2026-12-23T13:14:45.737574",
+    "alert_status": "ok",
     "breach_last_notified": "2026-12-21"
   },
   "correlation": {

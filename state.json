@@ -1,44 +1,44 @@
 {
   "MU": {
-    "missing_count": 1,
-    "rolling_high": 806.3699951171875,
-    "last_price": 760.1900024414062,
+    "missing_count": 0,
+    "rolling_high": 800.0,
+    "last_price": 738.780029296875,
     "effective_stop": 700,
-    "last_checked": "2026-12-25T13:12:52.286747",
+    "last_checked": "2026-12-28T15:45:57.088113",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-30"
   },
   "SKHY": {
-    "missing_count": 1,
-    "rolling_high": 132.25999450683594,
-    "last_price": 124.43000030517578,
-    "effective_stop": 115.06619522094726,
-    "last_checked": "2026-12-25T13:12:53.907009",
+    "missing_count": 0,
+    "rolling_high": 131.3699951171875,
+    "last_price": 119.25,
+    "effective_stop": 114.29189575195312,
+    "last_checked": "2026-12-28T15:45:58.708094",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "HY9H": {
-    "missing_count": 1,
-    "rolling_high": 894.0,
-    "last_price": 834.0,
-    "effective_stop": 777.78,
-    "last_checked": "2026-12-25T13:12:55.542164",
+    "missing_count": 0,
+    "rolling_high": 864.0,
+    "last_price": 792.0,
+    "effective_stop": 751.68,
+    "last_checked": "2026-12-28T15:46:00.377119",
     "alert_status": "ok",
     "breach_last_notified": "2026-11-17"
   },
   "TSM": {
-    "missing_count": 1,
+    "missing_count": 0,
     "rolling_high": 358.0400085449219,
-    "last_price": 348.1099853515625,
+    "last_price": 343.5299987792969,
     "effective_stop": 365,
-    "last_checked": "2026-12-25T13:12:57.189504",
+    "last_checked": "2026-12-28T15:46:02.030687",
     "alert_status": "breached",
-    "breach_last_notified": "2026-12-25"
+    "breach_last_notified": "2026-12-28"
   },
   "correlation": {
     "sox_below_50dma": {
       "active": true,
-      "last_notified": "2026-12-25"
+      "last_notified": "2026-12-28"
     },
     "dram_etf_drop": {
       "active": false,
